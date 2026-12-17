@@ -14,7 +14,7 @@
 
 I build responsive, reliable, and scalable web, mobile, and desktop applications across frontend and backend systems, focusing on **TypeScript**, **React**, **Next.js**, and **NestJS**. Currently an Information Technology student in the Vietnam-Japan Program at **Hanoi University of Science and Technology (HUST)**.
 
-- 🔭 **Current Focus:** Full-stack web development with Next.js, NestJS, and PostgreSQL
+- 🔭 **Current Focus:** Frontend | Full-stack web development with Next.js, NestJS, and PostgreSQL
 - 🎯 **Looking for:** Software Engineer Intern, Frontend, or Full-stack opportunities
 
 ## Experience & Education
